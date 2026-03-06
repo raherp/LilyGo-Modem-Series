@@ -53,7 +53,7 @@
 #define GSM_PIN ""
 
 // Your GPRS credentials, if any
-const char apn[]      = "YourAPN";
+const char apn[]      = "sensor.net";
 const char gprsUser[] = "";
 const char gprsPass[] = "";
 
@@ -64,9 +64,9 @@ const char wifiPass[] = "YourWiFiPass";
 // MQTT details
 const char *broker = "broker.hivemq.com";
 
-const char *topicLed       = "GsmClientTest/led";
-const char *topicInit      = "GsmClientTest/init";
-const char *topicLedStatus = "GsmClientTest/ledStatus";
+const char *topicLed       = "GsmClientTest8118/led";
+const char *topicInit      = "GsmClientTest8118/init";
+const char *topicLedStatus = "GsmClientTest8118/ledStatus";
 
 #include <TinyGsmClient.h>
 #include <PubSubClient.h>
@@ -124,7 +124,7 @@ boolean mqttConnect()
     SerialMon.print(broker);
 
     // Connect to MQTT Broker
-    boolean status = mqtt.connect("GsmClientTest");
+    boolean status = mqtt.connect("GsmClientTest8118");
 
     // Or, if you want to authenticate MQTT:
     // boolean status = mqtt.connect("GsmClientName", "mqtt_user", "mqtt_pass");
