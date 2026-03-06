@@ -36,15 +36,15 @@ bool use_ipv6_access_point = false; // Whether to use IPv6 to set the access poi
 #ifdef NETWORK_APN
 String apn = NETWORK_APN;
 #else
-String apn = "";
+String apn = "sensor.net";
 #endif
 
 // MQTT details
-const char *broker = "test.mosquitto.org";
-const uint16_t broker_port = 1884;
-const char *broker_username = "rw";
-const char *broker_password = "readwrite";
-const char *client_id = "A76XX";
+const char *broker = "85.215.139.20";
+const uint16_t broker_port = 1883;
+const char *broker_username = "mqtt-user";
+const char *broker_password = "Fi0fA!Jp9hdm";
+const char *client_id = "T-SIM7000G";
 
 const char *subscribe_topic = "GsmMqttTest/subscribe";
 const char *publish_topic = "GsmMqttTest/publish";
